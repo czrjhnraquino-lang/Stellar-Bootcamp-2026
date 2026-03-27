@@ -175,3 +175,6 @@ The Stellar UniTour is a university roadshow bringing Stellar and Soroban smart 
 ---
 
 *Questions? Ask your facilitator during the session or reach out via the Rise In platform.*
+Full Name: Aquino, Czr Jhn R.
+Course and Year: Computer science second year
+Telegram Username: @caesarjahn
